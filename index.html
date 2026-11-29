@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster - Online Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">QuizMaster<span>.</span></h2>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="#about">About</a>
+            </div>
+
+            <button class="login-btn" id="auth-btn">Login</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="tagline">LEARN • PLAY • IMPROVE</p>
+
+                <h1>Challenge Your Mind.<br>
+                    <span>Test Your Knowledge.</span>
+                </h1>
+
+                <p class="description">
+                    Explore exciting quizzes, test your skills
+                    and discover how much you know.
+                </p>
+
+                <a href="#categories" class="start-btn">
+                    Explore Quizzes →
+                </a>
+            </div>
+        </section>
+
+        <section class="categories" id="categories">
+            <p class="section-label">CHOOSE YOUR SUBJECT</p>
+            <h2>Explore Quiz Categories</h2>
+
+            <div class="category-container">
+
+                <div class="category-card">
+                    <div class="category-icon">💻</div>
+                    <h3>Programming</h3>
+                    <p>Test your coding knowledge.</p>
+                    <button class="quiz-btn" data-category="Programming">Start Quiz →</button>
+
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🧠</div>
+                    <h3>General Knowledge</h3>
+                    <p>Explore the world around you.</p>
+                    <button class="quiz-btn" data-category="General Knowledge">Start Quiz →</button>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🔬</div>
+                    <h3>Science</h3>
+                    <p>Challenge your scientific thinking.</p>
+                    <button class="quiz-btn" data-category="Science">Start Quiz →</button>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🔢</div>
+                    <h3>Mathematics</h3>
+                    <p>Improve your problem-solving skills.</p>
+                    <button class="quiz-btn" data-category="Mathematics">Start Quiz →</button>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+
+    <section class="quiz-section" id="quiz-section" style="display: none;">
+
+        <div class="quiz-header">
+            <h2 id="quiz-category">Programming Quiz</h2>
+            <p id="question-number">Question 1 of 3</p>
+            <p id="timer">Time Left: 30s</p>
+        </div>
+
+        <div class="progress-container">
+            <div id="progress-bar"></div>
+        </div>
+
+        <div class="quiz-box">
+
+            <h3 id="question">Question will appear here</h3>
+
+            <div id="options-container">
+                <!-- Options will appear here -->
+            </div>
+            <p id="answer-feedback"></p>
+
+            <div class="quiz-navigation">
+                <button id="previous-btn">Previous</button>
+                <button id="next-btn">Next</button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="result-section" id="result-section" style="display: none;">
+
+        <h2>Quiz Completed!</h2>
+
+        <h1 id="final-score">0 / 3</h1>
+        <p id="final-message"></p>
+
+        <div class="result-stats">
+
+            <div class="stat-card">
+                <h3 id="correct-count">0</h3>
+                <p>Correct Answers</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="incorrect-count">0</h3>
+                <p>Incorrect Answers</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="percentage">0%</h3>
+                <p>Percentage</p>
+            </div>
+
+        </div>
+
+        <button id="restart-btn">Try Again</button>
+        <button id="home-btn">Back to Home</button>
+
+    </section>
+
+    <!-- Authentication Section -->
+
+    <section class="auth-section" id="auth-section" style="display: none;">
+
+        <div class="auth-card">
+
+            <h2 id="auth-title">Welcome Back!</h2>
+
+            <p id="auth-subtitle">
+                Login to continue your learning journey.
+            </p>
+
+            <form id="auth-form">
+
+                <div class="form-group" id="name-group" style="display: none;">
+
+                    <label for="username">Full Name</label>
+
+                    <input type="text" id="username" placeholder="Enter your name">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="email">Email Address</label>
+
+                    <input type="email" id="email" placeholder="Enter your email" required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="password">Password</label>
+
+                    <input type="password" id="password" placeholder="Enter your password" required>
+
+                </div>
+
+                <button type="submit" class="auth-submit">
+                    Login
+                </button>
+
+            </form>
+
+            <p id="auth-message"></p>
+
+            <p class="auth-switch">
+
+                <span id="switch-text">
+                    Don't have an account?
+                </span>
+
+                <a href="#" id="switch-auth">
+                    Register
+                </a>
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+
+    <footer id="about">
+        <p>© 2026 QuizMaster. Learn something new every day.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

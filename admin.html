@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster Admin</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <header class="admin-header">
+        <h2>QuizMaster <span>Admin</span></h2>
+        <a href="index.html">View Website</a>
+    </header>
+
+    <main class="admin-container">
+
+        <h1>Admin Dashboard</h1>
+        <p>Manage your quiz questions.</p>
+
+        <div class="stats">
+            <div class="stat">
+                <h2 id="total-questions">0</h2>
+                <p>Total Questions</p>
+            </div>
+
+            <div class="stat">
+                <h2>4</h2>
+                <p>Categories</p>
+            </div>
+        </div>
+
+        <section class="admin-card">
+
+            <h2>Add New Question</h2>
+
+            <form id="question-form">
+
+                <label>Category</label>
+
+                <select id="category" required>
+                    <option value="Programming">Programming</option>
+                    <option value="General Knowledge">General Knowledge</option>
+                    <option value="Science">Science</option>
+                    <option value="Mathematics">Mathematics</option>
+                </select>
+
+                <label>Question</label>
+                <input id="question" type="text"
+                       placeholder="Enter question" required>
+
+                <label>Option 1</label>
+                <input id="option1" required>
+
+                <label>Option 2</label>
+                <input id="option2" required>
+
+                <label>Option 3</label>
+                <input id="option3" required>
+
+                <label>Option 4</label>
+                <input id="option4" required>
+
+                <label>Correct Answer</label>
+
+                <select id="answer" required>
+                    <option value="">Choose correct answer</option>
+                    <option value="0">Option 1</option>
+                    <option value="1">Option 2</option>
+                    <option value="2">Option 3</option>
+                    <option value="3">Option 4</option>
+                </select>
+
+                <button type="submit">Add Question</button>
+
+            </form>
+
+            <p id="admin-message"></p>
+
+        </section>
+
+        <section class="admin-card">
+
+            <h2>Manage Questions</h2>
+
+            <div id="question-list"></div>
+
+        </section>
+
+    </main>
+
+    <script src="admin.js"></script>
+
+</body>
+</html>
