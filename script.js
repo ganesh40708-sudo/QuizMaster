@@ -112,7 +112,7 @@ let currentQuestions = [];
 let currentQuestionIndex = 0;
 let score = 0;
 let userAnswers = [];
-let timeLeft = 30;
+let timeLeft = 45;
 let timerInterval;
 
 // Start quiz
