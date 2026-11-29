@@ -149,7 +149,7 @@ function startTimer() {
 
     clearInterval(timerInterval);
 
-    timeLeft = 30;
+    timeLeft = 45;
 
     const timerElement = document.getElementById("timer");
 
